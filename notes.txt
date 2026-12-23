@@ -1,0 +1,23 @@
+# Runge-Kutta method for differential equation solver
+
+
+computeAABB(shape, position, rotation);
+computeArea(shape);
+computeInertia(shape, mass);
+computeCentroid(shape);
+collide(shapeA, shapeB, ...);
+
+You already know that applying a force produces acceleration:
+
+F=ma
+Force = mass x acceleration
+
+The rotational equivalent is:
+
+tau=I x alpha
+Torque = moment of inertia x angular acceleration
+
+Where:
+- \(\tau\) is torque.
+- \(I\) is moment of inertia.
+- \(\alpha\) is angular acceleration.
